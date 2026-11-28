@@ -1,26 +1,18 @@
-<!-- Header Banner -->
+<!-- Local Header Banner (always loads reliably) -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:0ea5e9&height=215&section=header&text=Prashant%20Kumar%20Ary&fontSize=42&fontColor=ffffff&fontAlignY=36&desc=SDET-II%20%7C%20QA%20Automation%20Engineer%20%7C%20FinTech%20%26%20AI-Powered%20Testing&descAlignY=62&descSize=16&animation=fadeIn" alt="Prashant Kumar Ary Header" width="100%"/>
+  <img src="./header.svg" alt="Prashant Kumar Ary - SDET-II | QA Automation Engineer" width="100%" />
 </p>
 
-<!-- Animated Typing Tagline -->
+<!-- Animated Typing Tagline (sized to fit without clipping) -->
 <p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=900&color=38BDF8&center=true&vCenter=true&width=760&lines=SDET-II+%7C+3%2B+Years+in+FinTech+%26+Payment+Systems+Automation;Selenium%2C+Playwright%2C+Cypress%2C+PyTest+%26+Rest+Assured;Building+AI-Powered+Log+Triage+%26+SQL+Server+MCP+Tools;Shift-Left+Quality+%7C+CI%2FCD+Pipelines+%7C+ISO+8583+%26+ACH" alt="Typing SVG" />
-  </a>
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=17&duration=3200&pause=900&color=38BDF8&center=true&vCenter=true&width=640&lines=SDET-II+%7C+3%2B+Years+in+FinTech+Test+Automation;Playwright%2C+Selenium%2C+Cypress%2C+PyTest+%26+Rest+Assured;AI-Powered+Log+Triage+%26+SQL+Server+MCP+Developer;Shift-Left+Quality+%7C+Jenkins%2C+Azure+DevOps+%26+SQL" alt="Typing SVG" /></a>
 </p>
 
-<!-- Contact & Profile Links -->
+<!-- Contact & Profile Links (no newline inside <a> so no '_' artifact) -->
 <p align="center">
-  <a href="https://www.linkedin.com/in/prashant-kumar-ary-336463205/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:prashantkumar231197@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://github.com/prashant231197" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
+  <a href="https://www.linkedin.com/in/prashant-kumar-ary-336463205/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:prashantkumar231197@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://github.com/prashant231197" target="_blank"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
   <img src="https://komarev.com/ghpvc/?username=prashant231197&style=for-the-badge&color=38BDF8&label=PROFILE+VIEWS" alt="Profile Views" />
 </p>
 
@@ -113,7 +105,7 @@ status: Open to SDET-II / Senior QA Automation Engineer roles (Remote or Relocat
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4>🤖 AI-Powered Triage & Reconciliation Platform</h4>
+      <h4>🤖 AI-Powered Triage &amp; Reconciliation Platform</h4>
       <p>Full-stack QA triage platform auto-parsing <b>10,000+ test logs</b> and classifying automation vs. application failures at <b>92% accuracy</b>, with smart Jira deduplication (<b>60% faster</b> defect mapping) across 53 functional categories.</p>
       <sub><code>React</code> · <code>TypeScript</code> · <code>Node.js</code> · <code>FastAPI</code> · <code>Claude API</code></sub>
     </td>
@@ -152,7 +144,6 @@ status: Open to SDET-II / Senior QA Automation Engineer roles (Remote or Relocat
 
 ---
 
-<!-- Footer Wave -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0ea5e9,50:1e293b,100:0f172a&height=110&section=footer&text=Quality%20is%20engineered%2C%20not%20inspected%20in.&fontSize=20&fontColor=ffffff&fontAlignY=65" alt="Footer Banner" width="100%"/>
+  <sub><i>"Quality is engineered, not inspected in."</i></sub>
 </p>
